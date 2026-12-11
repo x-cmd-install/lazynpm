@@ -1,14 +1,3 @@
-- repo: nix_stable_26_05
-  srcname: lazynpm
-  visiblename: lazynpm
-  version: 0.1.4
-  origversion: null
-  status: newest
-  summary: Terminal UI for npm
-  maintainers:
-    - airrnot1106@github
-  licenses:
-    - MIT
 - repo: aur
   srcname: lazynpm
   binname: lazynpm
@@ -22,6 +11,28 @@
   licenses:
     - MIT
 - repo: nix_stable_25_11
+  srcname: lazynpm
+  visiblename: lazynpm
+  version: 0.1.4
+  origversion: null
+  status: newest
+  summary: Terminal UI for npm
+  maintainers:
+    - airrnot1106@github
+  licenses:
+    - MIT
+- repo: nix_stable_26_05
+  srcname: lazynpm
+  visiblename: lazynpm
+  version: 0.1.4
+  origversion: null
+  status: newest
+  summary: Terminal UI for npm
+  maintainers:
+    - airrnot1106@github
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: lazynpm
   visiblename: lazynpm
   version: 0.1.4
